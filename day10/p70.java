@@ -1,6 +1,6 @@
 package day10;
 // Climbing stairs -LC 70
-public class Main {
+public class p70 {
 
     public static int climbStairs(int n) {
         if (n <= 2) {
