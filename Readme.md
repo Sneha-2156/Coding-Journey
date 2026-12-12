@@ -1,10 +1,10 @@
 # 🚀 Coding Journey
 
-A day-by-day log of my **Java + DSA practice**, built one problem at a time. Each file is a single, focused problem with the logic explained in comments and the time/space complexity noted.
+A day-by-day log of my **Java + DSA practice**, built one problem at a time. Each file is a single, focused problem with the logic explained in comments, and the time/space complexity of every solution is listed in the tables below.
 
 > Goal: become job-ready and interview-confident in full-stack Java by building a strong DSA foundation.
 
-**Progress so far:** 7 days · 55 problems · 59 solution files (brute force → optimized)
+**Progress so far:** 14 days · 90 problems · 94 solution files (brute force → optimized)
 
 ---
 
@@ -12,13 +12,20 @@ A day-by-day log of my **Java + DSA practice**, built one problem at a time. Eac
 
 ```
 Coding-Journey/
-├── day1/   # Basics: math, arrays, strings, searching            (p1 – p20)
-├── day2/   # Hashing, two pointers, sorting, recursion           (p21 – p29)
-├── day3/   # Recursion vs iteration, binary search, math tricks  (p30 – p35)
-├── day4/   # Arrays: greedy, Kadane, prefix/suffix, intervals    (p36 – p40)
-├── day5/   # Two pointers & strings: rain water, anagram, prefix (p41 – p45)
-├── day6/   # Arrays: rotation, matrix, Dutch flag, majority      (p46 – p50)
-└── day7/   # Permutations, 3Sum, prefix sum + hashing            (p51 – p55)
+├── day01/   # Basics: math, arrays, strings, searching               (p1 – p20)
+├── day02/   # Hashing, two pointers, sorting, recursion              (p21 – p29)
+├── day03/   # Recursion vs iteration, binary search, math tricks     (p30 – p35)
+├── day04/   # Arrays: greedy, Kadane, prefix/suffix, intervals       (p36 – p40)
+├── day05/   # Two pointers & strings: rain water, anagram, prefix    (p41 – p45)
+├── day06/   # Arrays: rotation, matrix, Dutch flag, majority         (p46 – p50)
+├── day07/   # Permutations, 3Sum, prefix sum + hashing               (p51 – p55)
+├── day08/   # Linked list basics, string reversal, XOR               (p56 – p60)
+├── day09/   # Prefix sum, 2D arrays, XOR, binary search on partition (p61 – p65)
+├── day10/   # Linked lists: merge, cycle, remove nth; climbing stairs (p66 – p70)
+├── day11/   # PriorityQueue, tree preorder, first star patterns      (p71 – p75)
+├── day12/   # Pattern printing: triangles & number patterns          (p76 – p80)
+├── day13/   # Pattern printing: Floyd's, 0–1 and pyramid patterns    (p81 – p85)
+└── day14/   # Pattern printing: butterfly, diamond, Pascal's triangle (p86 – p90)
 ```
 
 Each file is named `p<number>.java`. When a problem has more than one approach, the better one gets a letter suffix:
@@ -26,7 +33,7 @@ Each file is named `p<number>.java`. When a problem has more than one approach, 
 - Day 2: `p26` → `p26b` (second, better approach)
 - Day 3: each approach has its own file number (`p30`, `p31`, …)
 - Day 4: `p36` → `p36a`, `p37` → `p37a` (brute force first, optimized `a` version next)
-- Days 5–7: one file per problem, with the other approaches explained in the comments at the top
+- Days 5–14: one file per problem. A problem I come back to gets a new number and is marked as a revisit (for example `p64` revisits `p60`, and `p69` revisits `p56`)
 
 ---
 
@@ -130,6 +137,80 @@ Each file is named `p<number>.java`. When a problem has more than one approach, 
 | p54 | Subarray sum equals K | 560 | Prefix sum + HashMap | O(n) | O(n) |
 | p55 | Longest consecutive sequence | 128 | HashSet, start only at sequence beginnings | O(n) | O(n) |
 
+### Day 8 — Linked Lists, Strings & XOR
+
+| File | Problem | LC | Approach | Time | Space |
+|------|---------|----|----------|------|-------|
+| p56 | Middle of the linked list | 876 | Slow & fast pointers | O(n) | O(1) |
+| p57 | Reverse linked list | 206 | Iterative: flip each link with `prev` / `curr` / `next` | O(n) | O(1) |
+| p58 | Reverse string | 344 | Two pointers, swap from both ends | O(n) | O(1) |
+| p59 | Reverse words in a string III | 557 | Split into words, reverse each with `StringBuilder` | O(n) | O(n) |
+| p60 | Single number | 136 | XOR of all elements (pairs cancel out) | O(n) | O(1) |
+
+### Day 9 — Prefix Sums, 2D Arrays & Binary Search
+
+| File | Problem | LC | Approach | Time | Space |
+|------|---------|----|----------|------|-------|
+| p61 | Running sum of 1D array | 1480 | Prefix sum, updated in place | O(n) | O(1) |
+| p62 | Richest customer wealth | 1672 | Sum each customer's row, track the max | O(m·n) | O(1) |
+| p63 | Contains duplicate (revisit of p38) | 217 | Brute force, nested loops | O(n²) | O(1) |
+| p64 | Single number (revisit of p60) | 136 | XOR of all elements | O(n) | O(1) |
+| p65 | Median of two sorted arrays | 4 | Binary search on the partition of the smaller array | O(log(min(m, n))) | O(1) |
+
+### Day 10 — Linked Lists & Climbing Stairs
+
+| File | Problem | LC | Approach | Time | Space |
+|------|---------|----|----------|------|-------|
+| p66 | Merge two sorted lists | 21 | Dummy node + tail pointer | O(m + n) | O(1) |
+| p67 | Linked list cycle | 141 | Floyd's slow & fast pointers | O(n) | O(1) |
+| p68 | Remove Nth node from end | 19 | Dummy node + two pointers kept n apart | O(n) | O(1) |
+| p69 | Middle of the linked list (revisit of p56) | 876 | Slow & fast pointers | O(n) | O(1) |
+| p70 | Climbing stairs | 70 | Iteration with two variables (Fibonacci pattern) | O(n) | O(1) |
+
+### Day 11 — PriorityQueue, Trees & First Patterns
+
+| File | Problem | LC | Approach | Time | Space |
+|------|---------|----|----------|------|-------|
+| p71 | PriorityQueue basics | – | `offer` / `peek` / `poll` / `size`, custom `Comparator` for a max-heap | offer & poll O(log n), peek O(1) | O(n) |
+| p72 | Binary tree preorder traversal | 144 | Recursion: root → left → right | O(n) | O(h)‡ |
+| p73 | Rectangle pattern | – | Nested loops | O(n·m) | O(1) |
+| p74 | Hollow rectangle pattern | – | Nested loops, `*` only on the border | O(n·m) | O(1) |
+| p75 | Half pyramid | – | Inner loop runs up to the row number | O(n²) | O(1) |
+
+*‡h = height of the tree (recursion stack).*
+
+### Day 12 — Pattern Printing: Triangles & Number Patterns
+
+| File | Pattern | Key idea |
+|------|---------|----------|
+| p76 | Reverse half pyramid | Outer loop counts down from n, inner loop runs up to `i` |
+| p77 | Number triangle (`1`, `12`, `123` …) | Print `j` while the inner loop runs up to `i` |
+| p78 | Inverted number triangle (`12345` … `1`) | Same as p77, with the outer loop counting down |
+| p79 | Inverted triangle of 1s | Print a fixed value, rows shrink from n to 1 |
+| p80 | Triangle of 1s | Print a fixed value, rows grow from 1 to n |
+
+### Day 13 — Pattern Printing: Floyd's, 0–1 & Pyramids
+
+| File | Pattern | Key idea |
+|------|---------|----------|
+| p81 | Floyd's triangle | One counter that keeps increasing across rows |
+| p82 | 0–1 triangle | Print `1` if `i + j` is even, otherwise `0` |
+| p83 | Parallelogram of stars | `n - i` spaces, then `n` stars |
+| p84 | Number pyramid (`1`, `2 2`, `3 3 3` …) | `n - i` spaces, then the row number `i` printed `i` times |
+| p85 | Palindromic number pyramid | Spaces, then count down `i → 1`, then count up `2 → i` |
+
+### Day 14 — Pattern Printing: Butterfly, Diamond & Pascal
+
+| File | Pattern | Key idea |
+|------|---------|----------|
+| p86 | Butterfly | Stars, a gap of `2(n - i)` spaces, mirrored stars; then the same in reverse |
+| p87 | Diamond | Top half: `n - i` spaces + `2i - 1` stars; bottom half mirrors it |
+| p88 | Hollow butterfly | Butterfly, but only the first and last column of each wing is a `*` |
+| p89 | Hollow rhombus | Leading spaces + a hollow rectangle (stars on the border only) |
+| p90 | Pascal's triangle | Each value comes from the previous one: `num = num × (i - j) / (j + 1)` |
+
+*All pattern programs on Days 11–14 take O(n²) time and O(1) extra space, where n is the number of rows.*
+
 ---
 
 ## 🧠 Concepts Covered
@@ -162,12 +243,23 @@ Each file is named `p<number>.java`. When a problem has more than one approach, 
 - **3Sum:** sort, fix one number, two pointers for the rest, skip duplicates
 - **Prefix sum + HashMap:** count subarrays with sum K in one pass
 - **HashSet sequence starts:** only count from a number whose predecessor is missing
+- **Linked lists:** `ListNode` class, reverse by flipping links, `prev` / `curr` / `next` pointers
+- **Slow & fast pointers:** find the middle of a list, detect a cycle (Floyd's algorithm)
+- **Dummy node:** merge two sorted lists and remove the Nth node without special-casing the head
+- **XOR trick:** equal numbers cancel out, leaving the single number
+- **In-place prefix sum:** running sum without extra space
+- **Binary search on a partition:** median of two sorted arrays in O(log(min(m, n)))
+- **Dynamic programming (intro):** climbing stairs with two rolling variables
+- **PriorityQueue:** `offer`, `peek`, `poll`, and a custom `Comparator` for a max-heap
+- **Binary trees:** `Node` class and recursive preorder traversal
+- **Pattern printing:** nested loops for rows, columns and spaces; hollow shapes with border checks
+- **Pascal's triangle:** build each value from the previous one
 
 ---
 
 ## ▶️ How to Run
 
-**Requirements:** JDK 25 or later (the files use the simplified instance `void main()` entry point).
+**Requirements:** JDK 25 or later (most files use the simplified instance `void main()` entry point). The few files that use the classic `public static void main(String[] args)` (`p65`, `p66`–`p70`, `p72`) also run on older JDKs.
 
 ```bash
 # Clone the repository
@@ -175,11 +267,13 @@ git clone https://github.com/Sneha-2156/Coding-Journey.git
 cd Coding-Journey
 
 # Compile a file
-javac day1/p1.java
+javac day01/p1.java
 
 # Run it (use the package name)
-java day1.p1
+java day01.p1
 ```
+
+Folder names are zero-padded (`day01` … `day14`) and match each file's `package` line, so use the same name when you run a class, for example `java day14.p90`.
 
 Or just open the folder in IntelliJ IDEA / VS Code and run any file directly.
 
@@ -194,8 +288,15 @@ Or just open the folder in IntelliJ IDEA / VS Code and run any file directly.
 - [x] Day 5 — Rain water, palindrome, anagram, common prefix, first unique character
 - [x] Day 6 — Merge intervals (revisit), rotate array & image, sort colors, majority element
 - [x] Day 7 — Next permutation, 3Sum, container with most water, subarray sum K, longest consecutive
-- [ ] Day 8 — Coming soon
-- [ ] Later — Linked lists, stacks & queues, trees, dynamic programming
+- [x] Day 8 — Middle of list, reverse list, reverse string, reverse words, single number
+- [x] Day 9 — Running sum, richest customer, contains duplicate, single number (revisit), median of two sorted arrays
+- [x] Day 10 — Merge sorted lists, list cycle, remove Nth from end, middle of list (revisit), climbing stairs
+- [x] Day 11 — PriorityQueue basics, preorder traversal, rectangle / hollow rectangle / half pyramid
+- [x] Day 12 — Reverse pyramid and number triangle patterns
+- [x] Day 13 — Floyd's triangle, 0–1 triangle, parallelogram, number pyramids
+- [x] Day 14 — Butterfly, diamond, hollow butterfly, hollow rhombus, Pascal's triangle
+- [ ] Day 15 — Coming soon
+- [ ] Later — Stacks & queues, binary search trees, heaps, graphs, more dynamic programming
 
 ---
 
